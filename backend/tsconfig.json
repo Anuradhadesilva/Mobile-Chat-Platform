@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "target": "es2020", /* Modern JavaScript for Node */
+    "module": "commonjs", /* Standard Node.js module system */
+    "lib": [
+      "es2020"
+    ], /* Library support */
+    "outDir": "./dist", /* Where the compiled JS files go */
+    "rootDir": "./", /* Where your TS files are located */
+    "strict": true, /* Enable all strict type-checking options (Important for the job test!) */
+    "esModuleInterop": true, /* Enables compatibility between CommonJS and ES Modules */
+    "skipLibCheck": true, /* Skip type checking of declaration files to save time */
+    "forceConsistentCasingInFileNames": true /* Disallow inconsistently-cased references to the same file */
+  },
+  "exclude": [
+    "node_modules",
+    "dist"
+  ] /* Don't compile library files or already compiled files */
+}
